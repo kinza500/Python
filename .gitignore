@@ -1,0 +1,17 @@
+# Secrets - never commit your real keys
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Generated outputs (keep the sample, ignore new runs)
+outputs/result_*.md
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

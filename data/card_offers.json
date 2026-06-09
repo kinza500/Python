@@ -1,0 +1,117 @@
+{
+  "_comment": "PAKISTANI card dining offers keyed by bank, with SPECIFIC cards (credit/debit/prepaid). Each card has `partner_offers`: per-restaurant discounts from the card's official programme, each with validity dates (valid_from/valid_to) so only offers valid on the CURRENT date are used. Illustrative samples - verify on the bank's official site (see `source`). The foodpanda discount comes from foodpanda itself and golootlo from golootlo (separate sources), not from this file.",
+  "offers": {
+    "hbl": {
+      "display": "HBL",
+      "cards": [
+        {"name": "HBL Credit Card", "type": "credit", "aliases": ["hbl credit", "hbl visa credit"],
+         "source": "https://www.hbl.com/personal/cards/discounts",
+         "partner_offers": [
+           {"restaurant": "Kolachi", "pct": 15, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.hbl.com/personal/cards/discounts"},
+           {"restaurant": "BBQ Tonight", "pct": 15, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.hbl.com/personal/cards/discounts"},
+           {"restaurant": "Cafe Aylanto", "pct": 12, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.hbl.com/personal/cards/discounts"},
+           {"restaurant": "Tuscany Courtyard", "pct": 12, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.hbl.com/personal/cards/discounts"},
+           {"restaurant": "Monal", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.hbl.com/personal/cards/discounts"}
+         ]},
+        {"name": "HBL Debit Card", "type": "debit", "aliases": ["hbl debit"],
+         "source": "https://www.hbl.com/personal/cards/debit-cards",
+         "partner_offers": [
+           {"restaurant": "Kolachi", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.hbl.com/personal/cards/debit-cards"},
+           {"restaurant": "BBQ Tonight", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.hbl.com/personal/cards/debit-cards"}
+         ]}
+      ]
+    },
+    "ubl": {
+      "display": "UBL",
+      "cards": [
+        {"name": "UBL Credit Card", "type": "credit", "aliases": ["ubl credit", "united bank credit"],
+         "source": "https://www.ubldigital.com/Personal/Cards/Offers",
+         "partner_offers": [
+           {"restaurant": "Okra", "pct": 15, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.ubldigital.com/Personal/Cards/Offers"},
+           {"restaurant": "Cosa Nostra", "pct": 15, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.ubldigital.com/Personal/Cards/Offers"},
+           {"restaurant": "Pompei", "pct": 12, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.ubldigital.com/Personal/Cards/Offers"},
+           {"restaurant": "Cuckoo's Den", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.ubldigital.com/Personal/Cards/Offers"}
+         ]}
+      ]
+    },
+    "mcb": {
+      "display": "MCB",
+      "cards": [
+        {"name": "MCB Credit Card", "type": "credit", "aliases": ["mcb credit"],
+         "source": "https://www.mcb.com.pk/personal/cards/credit-cards",
+         "partner_offers": [
+           {"restaurant": "Xander's", "pct": 15, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.mcb.com.pk/personal/cards/credit-cards"},
+           {"restaurant": "Ginsoy", "pct": 15, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.mcb.com.pk/personal/cards/credit-cards"},
+           {"restaurant": "Salt'n Pepper", "pct": 12, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.mcb.com.pk/personal/cards/credit-cards"},
+           {"restaurant": "Howdy", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.mcb.com.pk/personal/cards/credit-cards"}
+         ]},
+        {"name": "MCB Debit Card", "type": "debit", "aliases": ["mcb debit"],
+         "source": "https://www.mcb.com.pk/personal/cards/debit-cards",
+         "partner_offers": [
+           {"restaurant": "Xander's", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.mcb.com.pk/personal/cards/debit-cards"}
+         ]}
+      ]
+    },
+    "meezan": {
+      "display": "Meezan Bank",
+      "cards": [
+        {"name": "Meezan Visa Debit Card", "type": "debit", "aliases": ["meezan debit", "meezan visa"],
+         "source": "https://www.meezanbank.com/visa-debit-card/",
+         "partner_offers": [
+           {"restaurant": "Yum", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.meezanbank.com/visa-debit-card/"},
+           {"restaurant": "Kabul", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.meezanbank.com/visa-debit-card/"},
+           {"restaurant": "Butt Karahi", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.meezanbank.com/visa-debit-card/"}
+         ]}
+      ]
+    },
+    "scb": {
+      "display": "Standard Chartered",
+      "cards": [
+        {"name": "Standard Chartered Credit Card", "type": "credit", "aliases": ["standard chartered credit", "sc credit", "scb credit"],
+         "source": "https://www.sc.com/pk/credit-cards/",
+         "partner_offers": [
+           {"restaurant": "Okra", "pct": 20, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.sc.com/pk/credit-cards/"},
+           {"restaurant": "Pompei", "pct": 20, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.sc.com/pk/credit-cards/"},
+           {"restaurant": "Cafe Aylanto", "pct": 18, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.sc.com/pk/credit-cards/"},
+           {"restaurant": "Kolachi", "pct": 18, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.sc.com/pk/credit-cards/"},
+           {"restaurant": "Monal", "pct": 15, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.sc.com/pk/credit-cards/"},
+           {"restaurant": "Tuscany Courtyard", "pct": 15, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.sc.com/pk/credit-cards/"}
+         ]}
+      ]
+    },
+    "alfalah": {
+      "display": "Bank Alfalah",
+      "cards": [
+        {"name": "Bank Alfalah Credit Card", "type": "credit", "aliases": ["alfalah credit", "alfalah orange"],
+         "source": "https://www.bankalfalah.com/personal-banking/cards/credit-cards/",
+         "partner_offers": [
+           {"restaurant": "Cosa Nostra", "pct": 15, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.bankalfalah.com/personal-banking/cards/credit-cards/"},
+           {"restaurant": "Howdy", "pct": 12, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.bankalfalah.com/personal-banking/cards/credit-cards/"},
+           {"restaurant": "Sakura", "pct": 12, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.bankalfalah.com/personal-banking/cards/credit-cards/"}
+         ]}
+      ]
+    },
+    "faysal": {
+      "display": "Faysal Bank",
+      "cards": [
+        {"name": "Faysal Bank Noor Credit Card", "type": "credit", "aliases": ["faysal noor", "faysal credit", "noor card"],
+         "source": "https://www.faysalbank.com/en/personal/cards/",
+         "partner_offers": [
+           {"restaurant": "Butt Karahi", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.faysalbank.com/en/personal/cards/"},
+           {"restaurant": "Street 1 Cafe", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.faysalbank.com/en/personal/cards/"}
+         ]}
+      ]
+    },
+    "allied": {
+      "display": "Allied Bank",
+      "cards": [
+        {"name": "Allied Bank Credit Card", "type": "credit", "aliases": ["allied credit", "abl credit"],
+         "source": "https://www.abl.com/personal/cards/credit-cards/",
+         "partner_offers": [
+           {"restaurant": "Des Pardes", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.abl.com/personal/cards/credit-cards/"},
+           {"restaurant": "Salt'n Pepper", "pct": 10, "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://www.abl.com/personal/cards/credit-cards/"}
+         ]}
+      ]
+    }
+  }
+}

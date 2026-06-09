@@ -1,0 +1,298 @@
+{
+  "_comment": "Fallback restaurant data for PAKISTANI cities, grouped by a normalised location keyword. Used only when the live OpenStreetMap (Overpass) lookup fails or returns nothing. Coordinates are approximate. More specific area keys (clifton, gulberg, f-7) are listed before broad city keys so they match first.",
+  "locations": {
+    "clifton": [
+      {
+        "name": "Kolachi",
+        "cuisine": "Pakistani / BBQ",
+        "lat": 24.7935,
+        "lon": 67.0512,
+        "address": "Do Darya, Clifton, Karachi",
+        "fp_vendor_pct": 10,
+        "foodpanda": true
+      },
+      {
+        "name": "BBQ Tonight",
+        "cuisine": "BBQ / Pakistani",
+        "lat": 24.8136,
+        "lon": 67.029,
+        "address": "Boat Basin, Clifton, Karachi",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Okra",
+        "cuisine": "Continental / Mediterranean",
+        "lat": 24.816,
+        "lon": 67.032,
+        "address": "Zamzama, Clifton, Karachi",
+        "fp_vendor_pct": 15,
+        "foodpanda": true
+      },
+      {
+        "name": "Xander's",
+        "cuisine": "Continental",
+        "lat": 24.8155,
+        "lon": 67.0305,
+        "address": "Khayaban-e-Shahbaz, Clifton",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Ginsoy",
+        "cuisine": "Chinese",
+        "lat": 24.8128,
+        "lon": 67.0312,
+        "address": "Clifton, Karachi",
+        "fp_vendor_pct": 10,
+        "foodpanda": true
+      }
+    ],
+    "gulberg": [
+      {
+        "name": "Cafe Aylanto",
+        "cuisine": "Continental / Mediterranean",
+        "lat": 31.5168,
+        "lon": 74.3503,
+        "address": "MM Alam Road, Gulberg, Lahore",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Cosa Nostra",
+        "cuisine": "Italian",
+        "lat": 31.5172,
+        "lon": 74.349,
+        "address": "MM Alam Road, Gulberg, Lahore",
+        "fp_vendor_pct": 10,
+        "foodpanda": true
+      },
+      {
+        "name": "Yum Chinese & Thai",
+        "cuisine": "Chinese / Thai",
+        "lat": 31.516,
+        "lon": 74.3511,
+        "address": "MM Alam Road, Gulberg, Lahore",
+        "fp_vendor_pct": 15,
+        "foodpanda": true
+      },
+      {
+        "name": "Salt'n Pepper Village",
+        "cuisine": "Pakistani buffet",
+        "lat": 31.514,
+        "lon": 74.348,
+        "address": "Gulberg, Lahore",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Howdy",
+        "cuisine": "American / Tex-Mex",
+        "lat": 31.5155,
+        "lon": 74.352,
+        "address": "MM Alam Road, Gulberg, Lahore",
+        "fp_vendor_pct": 10,
+        "foodpanda": true
+      }
+    ],
+    "f-7": [
+      {
+        "name": "Tuscany Courtyard",
+        "cuisine": "Italian",
+        "lat": 33.718,
+        "lon": 73.056,
+        "address": "F-7 Markaz, Islamabad",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Chaaye Khana",
+        "cuisine": "Cafe",
+        "lat": 33.719,
+        "lon": 73.0545,
+        "address": "F-7 Markaz, Islamabad",
+        "fp_vendor_pct": 20,
+        "foodpanda": true
+      },
+      {
+        "name": "Street 1 Cafe",
+        "cuisine": "Continental / Cafe",
+        "lat": 33.7172,
+        "lon": 73.0571,
+        "address": "F-7 Markaz, Islamabad",
+        "fp_vendor_pct": 10,
+        "foodpanda": true
+      },
+      {
+        "name": "Kabul Restaurant",
+        "cuisine": "Afghani",
+        "lat": 33.7185,
+        "lon": 73.0552,
+        "address": "F-7 Markaz, Islamabad",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Howdy",
+        "cuisine": "American / Tex-Mex",
+        "lat": 33.7168,
+        "lon": 73.0566,
+        "address": "F-7 Markaz, Islamabad",
+        "fp_vendor_pct": 10,
+        "foodpanda": true
+      }
+    ],
+    "karachi": [
+      {
+        "name": "BBQ Tonight",
+        "cuisine": "BBQ / Pakistani",
+        "lat": 24.8136,
+        "lon": 67.029,
+        "address": "Boat Basin, Karachi",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Kolachi",
+        "cuisine": "Pakistani / BBQ",
+        "lat": 24.7935,
+        "lon": 67.0512,
+        "address": "Do Darya, Karachi",
+        "fp_vendor_pct": 10,
+        "foodpanda": true
+      },
+      {
+        "name": "Sakura",
+        "cuisine": "Japanese",
+        "lat": 24.85,
+        "lon": 67.03,
+        "address": "Pearl Continental, Karachi",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Pompei",
+        "cuisine": "Italian",
+        "lat": 24.817,
+        "lon": 67.032,
+        "address": "Zamzama, Karachi",
+        "fp_vendor_pct": 10,
+        "foodpanda": true
+      }
+    ],
+    "lahore": [
+      {
+        "name": "Butt Karahi",
+        "cuisine": "Pakistani / Karahi",
+        "lat": 31.57,
+        "lon": 74.31,
+        "address": "Lakshmi Chowk, Lahore",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Cuckoo's Den",
+        "cuisine": "Pakistani",
+        "lat": 31.588,
+        "lon": 74.31,
+        "address": "Food Street, near Badshahi Mosque, Lahore",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Cafe Aylanto",
+        "cuisine": "Continental / Mediterranean",
+        "lat": 31.5168,
+        "lon": 74.3503,
+        "address": "MM Alam Road, Lahore",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Salt'n Pepper Village",
+        "cuisine": "Pakistani buffet",
+        "lat": 31.514,
+        "lon": 74.348,
+        "address": "Gulberg, Lahore",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      }
+    ],
+    "islamabad": [
+      {
+        "name": "Monal",
+        "cuisine": "Pakistani / Multi-cuisine",
+        "lat": 33.747,
+        "lon": 73.056,
+        "address": "Pir Sohawa Road, Islamabad",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Tuscany Courtyard",
+        "cuisine": "Italian",
+        "lat": 33.718,
+        "lon": 73.056,
+        "address": "F-7 Markaz, Islamabad",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Des Pardes",
+        "cuisine": "Pakistani",
+        "lat": 33.743,
+        "lon": 73.1,
+        "address": "Saidpur Village, Islamabad",
+        "fp_vendor_pct": 10,
+        "foodpanda": true
+      },
+      {
+        "name": "Chaaye Khana",
+        "cuisine": "Cafe",
+        "lat": 33.719,
+        "lon": 73.0545,
+        "address": "F-7 Markaz, Islamabad",
+        "fp_vendor_pct": 20,
+        "foodpanda": true
+      }
+    ],
+    "default": [
+      {
+        "name": "The Corner Bistro",
+        "cuisine": "Continental",
+        "lat": 0.0,
+        "lon": 0.0,
+        "address": "City Centre",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Spice Route",
+        "cuisine": "Pakistani",
+        "lat": 0.0,
+        "lon": 0.0,
+        "address": "Main Boulevard",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Cafe Aroma",
+        "cuisine": "Cafe",
+        "lat": 0.0,
+        "lon": 0.0,
+        "address": "Town Centre",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      },
+      {
+        "name": "Grill House",
+        "cuisine": "BBQ / Grill",
+        "lat": 0.0,
+        "lon": 0.0,
+        "address": "Commercial Area",
+        "fp_vendor_pct": 0,
+        "foodpanda": true
+      }
+    ]
+  }
+}

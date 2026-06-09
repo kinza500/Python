@@ -1,0 +1,13 @@
+{
+  "_comment": "Cached sample of golootlo (golootlo.pk) restaurant deals, keyed by a restaurant name keyword, each with a deal description, percentage and validity dates. Used by the golootlo finder as a fast source and offline fallback; live lookups search the web scoped to golootlo. Illustrative samples - verify on golootlo.",
+  "deals": [
+    {"restaurant": "Kolachi", "pct": 20, "deal": "20% off via golootlo", "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://golootlo.pk/"},
+    {"restaurant": "BBQ Tonight", "pct": 15, "deal": "15% off via golootlo", "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://golootlo.pk/"},
+    {"restaurant": "Okra", "pct": 10, "deal": "10% off via golootlo", "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://golootlo.pk/"},
+    {"restaurant": "Ginsoy", "pct": 15, "deal": "15% off via golootlo", "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://golootlo.pk/"},
+    {"restaurant": "Cafe Aylanto", "pct": 12, "deal": "12% off via golootlo", "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://golootlo.pk/"},
+    {"restaurant": "Howdy", "pct": 20, "deal": "20% off via golootlo", "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://golootlo.pk/"},
+    {"restaurant": "Tuscany Courtyard", "pct": 10, "deal": "10% off via golootlo", "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://golootlo.pk/"},
+    {"restaurant": "Chaaye Khana", "pct": 15, "deal": "15% off via golootlo", "valid_from": "2025-01-01", "valid_to": "2026-12-31", "source": "https://golootlo.pk/"}
+  ]
+}
